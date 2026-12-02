@@ -10,20 +10,20 @@ import game.tetris.utils.Tetromino;
 /**
  * Tetris jatekot jatszo, celvezerelt agens, amely informalt (heurisztikus)
  * keresessel valasztja ki az alakzatok helyet.
- * <p>
- * <b>Agens felepitese.</b> Az agens a kornyezetet (a palyat es az eso
+ *
+ * Agens felepitese. Az agens a kornyezetet (a palyat es az eso
  * alakzatot) a {@link TetrisState} masolatan keresztul eszleli, es minden
  * lepesben egy akciot ad vissza. Belso allapotkent egy tervet tarol: a cel
  * forgatast es a cel oszlopot. Amig a tervet nem erte el, forgat es mozgat,
  * utana az alakzatot leejti (DROP), ami plusz pontot is ad.
- * <p>
- * <b>Informalt kereses (moho legjobbat-eloszor kereses).</b> Amikor uj
+ *
+ * Informalt kereses (moho legjobbat-eloszor kereses). Amikor uj
  * alakzat jelenik meg, az agens kifejti az osszes lehetseges allapotot: minden
  * forgatasra es minden oszlopra leejti az alakzatot a palya egy masolatan,
  * majd az igy kapott allapotokat egy heurisztikus fuggvennyel ertekeli
  * ({@link #heuristic}), es a legjobbat valasztja celkent.
- * <p>
- * <b>Heurisztika.</b> Az agens egyetlen, egyszeru szempontot hasznal: az
+ *
+ * Heurisztika. Az agens egyetlen, egyszeru szempontot hasznal: az
  * alakzat kerueljon a leheto legmelyebbre (a leerkezesi sor indexe minel
  * nagyobb legyen). Az alacsonyan elhelyezett elemek tobbnyire a lyukas
  * reszeket toltik ki, igy idonkent teli sorok keletkeznek es eltunnek. Mivel
